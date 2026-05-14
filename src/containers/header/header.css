@@ -1,0 +1,17 @@
+.gpt3--header-section--padding{
+    background: var(--gradient-be);
+}
+.gradient-text {
+        /* 1. استدعاء المتغير الذي عرفته في الصورة */
+        background: var(--gradient-text);
+        
+        /* 2. قص الخلفية لتأخذ شكل الحروف فقط */
+        background-clip: text;
+        -webkit-background-clip: text;
+        
+        /* 3. جعل النص شفافاً لتظهر الخلفية المتدرجة من تحته */
+        -webkit-text-fill-color: transparent;
+        
+        /* سطر إضافي لضمان ظهور النص بشكل صحيح */
+        display: inline-block;
+    }
