@@ -21,7 +21,7 @@ export default function Navbar() {
 
                 </div>
                 <div className='gpt3--navbar-links-container'>
-                    <Menu/>
+                    {/* <Menu/> */}
                 
                 </div>
 

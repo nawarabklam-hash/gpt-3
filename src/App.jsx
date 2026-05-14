@@ -25,7 +25,7 @@ function App() {
           <Cta />
           <Blog />
           <Footre />
-<div>dfgjdfg</div>
+
         </div>
         </div>
   
