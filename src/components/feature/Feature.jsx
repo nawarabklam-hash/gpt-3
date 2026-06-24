@@ -1,9 +1,22 @@
 import'./feature.css'
-export default function Feature(){
+export default function Feature({title ,text}){
 
     return(
-        <>
-        <h1 className='Feature'> Feature</h1>
-        </>
+        <div className='gpt3--features-container--feature'>
+            <div className='gpt3--features-container--feature-title'>
+                <div/>
+                <h1>{title}</h1>
+
+                
+            </div>
+               <div className='gpt3--features-container--feature-text'>
+                <p>{text}</p>
+                </div>
+              
+              
+   
+        </div>
+        
+     
     )
 }

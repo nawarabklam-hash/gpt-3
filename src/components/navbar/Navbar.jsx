@@ -1,28 +1,32 @@
 import './navbar.css'
 import React, { useState } from 'react'
 import { RiMenu3Line, RiCloseLine } from 'react-icons/ri'
-import gpt3Logo from '../../assets/Gpt-3.png'
+import gpt3Logo from "../../assets/GPT-3.png"
+
+
+function Menu() {
+    return (
+        <><p><a href='#home'>Home</a></p>
+            <p><a href='#Wgpt3'>What is Gpt?</a></p>
+            <p><a href='#possibility'>Open AI</a></p>
+            <p><a href='#features'>Case Studies</a></p>
+            <p><a href='#blog'>Library</a></p></>
+    )
+}
 
 export default function Navbar() {
-    const Menu = () => (<><p><a href='#home'>Home</a></p>
-        <p><a href='#Wgpt3'>What is Gpt?</a></p>
-        <p><a href='#possibility'>Open AI</a></p>
-        <p><a href='#features'>Case Studies</a></p>
-        <p><a href='#blog'>Library</a></p></>)
-
-
     const [toggleMenu, setToggleMenu] = useState(false)
     return (
         <div className='gpt3--navbar'>
             <div className='gpt3--navbar-links'>
                 <div className='gpt3--navbar-links-logo'>
-                    <img className='imgu' src={gpt3Logo} alt='logo' />
+                    <img className='imgu' src={gpt3Logo} alt='gpt3Logo' />
 
 
                 </div>
                 <div className='gpt3--navbar-links-container'>
-                    {/* <Menu/> */}
-                
+                    <Menu />
+
                 </div>
 
             </div>
@@ -38,7 +42,7 @@ export default function Navbar() {
                 {toggleMenu && (
                     <div className='gpt3--navbar-menu-container scale-up-center' >
                         <div className='gpt3--navbar-menu-container-links'>
-                      <Menu/>
+                            <Menu />
                             <div className='gpt3--navbar-menu-container-links-sige'>
                                 <p>Sign in </p>
                                 <button type='button'>

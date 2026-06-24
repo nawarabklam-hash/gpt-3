@@ -6,7 +6,11 @@
    
 }
 body{
-    background:var(--color-bg);
+    background:rgba(4, 12, 24, 1);
+}
+.body h1{
+  background-color: var(--gradient-be);
+
 }
 a{
     color: unset;
@@ -70,5 +74,9 @@ a{
     }
     
   }
+  .APP-header-navbar{
+    background: var(--gradient-be);
+  }
+ 
   
   

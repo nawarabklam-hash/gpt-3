@@ -1,0 +1,26 @@
+.gpt3--brand{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items:center ;
+    margin-top: 40px;
+    
+
+}
+.gpt3--brand div{
+ 
+    flex: 1;
+    max-width: 150PX;
+    min-width: 120px;
+
+    margin: 1rem;
+    justify-content: center;
+    align-items: center;
+   
+
+}
+.gpt3--brand div img {
+    width: 100%;
+    height: auto;
+    object-fit: contain; /* يحافظ على أبعاد الشعار بدون تشويه */
+}

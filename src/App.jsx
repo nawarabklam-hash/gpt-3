@@ -15,8 +15,10 @@ function App() {
   return (
     <div className='APP'>
       <div className='greadient-bg'>
+        <div className='APP-header-navbar'>
         <Navbar />
         <Header />
+        </div>
         <div>
           <Brand />
           <WhatGpt3 />

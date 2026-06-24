@@ -3,7 +3,9 @@
     justify-content: space-between;
     align-items: center;
     padding: 2em 6rem;
-    background: var(--gradient-be);
+  
+  
+  
 }
 .gpt3--navbar-links{
     flex: 1;
